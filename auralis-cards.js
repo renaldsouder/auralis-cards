@@ -1967,7 +1967,10 @@ function Ft(e, t, n, r = {}, i) {
 				state: e ? jt(o) : Mt(o)
 			}, e && s === "light" && t === "light") {
 				let e = Nt(r);
-				Object.keys(e).length && (c.attributes = e);
+				e.brightness === 0 ? c = {
+					entityId: o,
+					state: Mt(o)
+				} : Object.keys(e).length && (c.attributes = e);
 			}
 		} else t === "lock" && (n === "lock" || n === "unlock") ? c = {
 			entityId: o,
@@ -19162,7 +19165,7 @@ var $d = class extends I {
       <div class="zones">${t.map((e) => this.renderZone(e))}</div>
     </div></ha-card>${this.renderStandaloneConfirmation()}`;
 	}
-}, ef = "0.30.0";
+}, ef = "0.30.1";
 customElements.get("auralis-room-card") || customElements.define("auralis-room-card", xr), customElements.get("auralis-covers-card") || customElements.define("auralis-covers-card", bn), customElements.get("auralis-pc-card") || customElements.define("auralis-pc-card", _i), customElements.get("auralis-unraid-card") || customElements.define("auralis-unraid-card", Ci), customElements.get("auralis-proxmox-card") || customElements.define("auralis-proxmox-card", Ai), customElements.get("auralis-navbar-card") || customElements.define("auralis-navbar-card", ca), customElements.get("auralis-lights-card") || customElements.define("auralis-lights-card", Nn), customElements.get("auralis-switches-card") || customElements.define("auralis-switches-card", ua), customElements.get("auralis-thermostat-card") || customElements.define("auralis-thermostat-card", Gn), customElements.get("auralis-fridge-card") || customElements.define("auralis-fridge-card", xa), customElements.get("auralis-energy-card") || customElements.define("auralis-energy-card", eo), customElements.get("auralis-consumption-card") || customElements.define("auralis-consumption-card", Qo), customElements.get("auralis-climate-card") || customElements.define("auralis-climate-card", Fo), customElements.get("auralis-weather-card") || customElements.define("auralis-weather-card", Vs), customElements.get("auralis-actions-card") || customElements.define("auralis-actions-card", mc), customElements.get("auralis-cameras-card") || customElements.define("auralis-cameras-card", jc), customElements.get("auralis-media-card") || customElements.define("auralis-media-card", el), customElements.get("auralis-tabs-card") || customElements.define("auralis-tabs-card", Dl), customElements.get("auralis-screensaver-card") || customElements.define("auralis-screensaver-card", su), customElements.get("auralis-batteries-card") || customElements.define("auralis-batteries-card", $u), customElements.get("auralis-irrigation-card") || customElements.define("auralis-irrigation-card", $d), customElements.get("orbit-room-card") || customElements.define("orbit-room-card", class extends xr {}), customElements.get("orbit-pc-card") || customElements.define("orbit-pc-card", class extends _i {}), customElements.get("orbit-unraid-card") || customElements.define("orbit-unraid-card", class extends Ci {}), customElements.get("orbit-proxmox-card") || customElements.define("orbit-proxmox-card", class extends Ai {}), customElements.get("orbit-navbar-card") || customElements.define("orbit-navbar-card", class extends ca {}), window.customCards = window.customCards || [];
 var tf = [
 	{

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.30.1
+
+- **Lumières, Pièce** : une intensité réglée à 0 % est attendue comme une extinction. La carte n'affiche plus « n'a pas confirmé la commande » quand la lampe s'est bien éteinte.
+- **Dépôt** : les images de la page de démonstration passent de la racine à `demo-public/`, et `salon.png`, inutilisée, est supprimée. Le bundle distribué ne change pas.
+
 ## 0.30.0
 
 - **Météo** : la carte suit enfin le thème clair. En `halo` et `aurora`, la façade prend un ciel pâle dans la teinte du temps (bleu ciel au soleil, gris-bleu sous la pluie, lavande la nuit), avec un texte sombre et des couleurs de température assombries pour rester lisibles. Elle reste sombre en `carbon` et `mono`, ou avec une photo de fond.

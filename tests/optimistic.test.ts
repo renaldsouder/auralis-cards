@@ -38,6 +38,14 @@ describe("Auralis optimistic display", () => {
     expect(expectedChanges(hass, "lock", "lock", {}, { entity_id: "lock.porte" })).toEqual([{ entityId: "lock.porte", state: "locked" }]);
   });
 
+  it("expects a light turned on at 0 % to switch off", () => {
+    const hass = house();
+    expect(expectedChanges(hass, "light", "turn_on", { brightness_pct: 0 }, { entity_id: ["light.plafond", "light.lampe"] }))
+      .toEqual([{ entityId: "light.lampe", state: "off" }]);
+    expect(expectedChanges(hass, "light", "turn_on", { brightness: 0 }, { entity_id: "light.lampe" }))
+      .toEqual([{ entityId: "light.lampe", state: "off" }]);
+  });
+
   it("expects nothing when nothing would change or the result cannot be predicted", () => {
     const hass = house();
     expect(expectedChanges(hass, "switch", "turn_on", {}, { entity_id: "switch.prise" })).toEqual([]);

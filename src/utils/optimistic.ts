@@ -116,7 +116,9 @@ export function expectedChanges(
       expectation = { entityId: id, state: on ? onState(id) : offState(id) };
       if (on && idDomain === "light" && domain === "light") {
         const attributes = lightAttributes(data);
-        if (Object.keys(attributes).length) expectation.attributes = attributes;
+        // Une intensité nulle éteint la lampe : Home Assistant la passe à `off`.
+        if (attributes.brightness === 0) expectation = { entityId: id, state: offState(id) };
+        else if (Object.keys(attributes).length) expectation.attributes = attributes;
       }
     } else if (domain === "lock" && (service === "lock" || service === "unlock")) {
       expectation = { entityId: id, state: service === "lock" ? "locked" : "unlocked" };
