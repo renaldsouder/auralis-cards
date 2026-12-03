@@ -95,8 +95,6 @@ Toutes les cartes sont enregistrées dans le point d'entrée TypeScript [`aurali
 
 ## Installation avec HACS
 
-Une fois le dépôt public créé :
-
 1. Ouvrir **HACS** dans Home Assistant.
 2. Ouvrir le menu à trois points puis **Dépôts personnalisés**.
 3. Coller l'URL GitHub du dépôt `https://github.com/renaldsouder/auralis-cards`.
